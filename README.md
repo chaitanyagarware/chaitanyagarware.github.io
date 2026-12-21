@@ -1,14 +1,13 @@
-# Chaitanya Garware — Responsive Portfolio
+# Chaitanya Garware’s portfolio
 
-This is the complete light-design portfolio. It adjusts its layout and type for phones, tablets, laptops and wide screens. It needs no build step.
+Open index.html in a browser to preview the site. All fonts, graphics and scripts load locally. No build step is required.
 
-## Preview
-Open `index.html` in a browser. Google Fonts load over the internet; system fallback fonts are included.
+## GitHub Desktop
 
-## Update the existing GitHub Pages website
-1. Extract this ZIP.
-2. In GitHub Desktop, open the repository via **Show in Explorer**.
-3. Copy all six files inside the extracted folder into the repository root (the folder that contains the existing index.html). Choose **Replace** when asked. Do not copy the ZIP itself or the outer extracted folder.
-4. In GitHub Desktop, review Changes, commit, and push to the branch configured for GitHub Pages. Check deployment and refresh the site after publishing.
+Open chaitanyagarware.github.io and choose Repository > Show in Explorer. Copy the extracted contents directly into the directory that contains index.html, merging folders and replacing matching files. Leave .git intact. Review changes, commit to the publishing branch and push.
 
-This package does not include the previous resume. Existing files on GitHub stay in the repository unless you separately remove them; older commits retain history.
+The ZIP contains only files for the current website. Copying the files over an existing checkout leaves unused legacy assets and any previous résumé in place. Check those files separately before publishing.
+
+## Editing
+
+Edit the content in index.html, the layout in style.css and the interactions in script.js. The portrait is images/bg_1.png. DM Sans is distributed under the SIL Open Font License in assets/OFL.txt.
